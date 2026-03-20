@@ -322,6 +322,6 @@ class WooCommerce {
 		echo sprintf( Integrations::SCRIPT_WRAPPER, "window.plausible( '$label', $props )" );
 
 		$order->add_meta_data( Integrations::PURCHASE_TRACKED_META_KEY, true );
-		$order->save();
+		$order->save_meta_data();
 	}
 }
